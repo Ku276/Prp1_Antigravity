@@ -1,0 +1,36 @@
+{
+  "validProducts": [
+    { "name": "Brocolli", "price": 8, "searchTerm": "Broc" },
+    { "name": "Cauliflower", "price": 25, "searchTerm": "Cau" },
+    { "name": "Cucumber", "price": 20, "searchTerm": "Cuc" },
+    { "name": "Raspberry", "price": 40, "searchTerm": "Ras" },
+    { "name": "Strawberry", "price": 18, "searchTerm": "Str" },
+    { "name": "Blueberry", "price": 15, "searchTerm": "ber" },
+    { "name": "Carrot", "price": 10, "searchTerm": "Car" },
+    { "name": "Tomato", "price": 5, "searchTerm": "Tom" }
+  ],
+  "partialSearchTerms": {
+    "multi_match": "ber",
+    "single_match": "Bro",
+    "no_match": "zzznotaproduct"
+  },
+  "specialCharacters": ["@#$%", "!!!", "   ", "<script>", "123456"],
+  "promoCode": {
+    "valid": "rahulshettyacademy",
+    "invalid": "INVALIDCODE123",
+    "discount_percent": 10
+  },
+  "checkout": {
+    "country": "India",
+    "termsRequired": true
+  },
+  "criticalProduct": {
+    "name": "Brocolli",
+    "quantity": 2,
+    "searchTerm": "Broc"
+  },
+  "edgeCases": {
+    "largeQuantity": 999,
+    "zeroQuantity": 0
+  }
+}
